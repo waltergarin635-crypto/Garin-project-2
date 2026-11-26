@@ -82,6 +82,10 @@ h3 { margin-bottom: 10px; font-size: 21px; letter-spacing: -.7px; }
 .trust-name { color: #728078; font: 800 15px 'Manrope', sans-serif; letter-spacing: -.5px; }
 
 .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.pillar-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.pillar-card { padding: 24px; }
+.pillar-card h3 { margin-top: 15px; }
+.pillar-number { color: #a63c3c; font: 800 13px 'Manrope', sans-serif; letter-spacing: 1.5px; }
 .course-card, .info-card, .event-card, .trainer-card, .price-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
 .course-image { width: 100%; height: 210px; object-fit: cover; }
 .course-body { padding: 22px; }
@@ -183,6 +187,7 @@ h3 { margin-bottom: 10px; font-size: 21px; letter-spacing: -.7px; }
   .hero-actions, .hero-note { justify-content: center; }
   .hero-art { width: min(600px, 100%); margin-inline: auto; }
   .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .pillar-grid { grid-template-columns: repeat(2, 1fr); }
   .feature-image { height: 360px; }
   .detail-grid { grid-template-columns: 1fr 280px; gap: 22px; }
   .contact-grid { gap: 30px; }
@@ -203,6 +208,7 @@ h3 { margin-bottom: 10px; font-size: 21px; letter-spacing: -.7px; }
   .trust-inner { justify-content: center; }
   .trust-label { width: 100%; text-align: center; }
   .card-grid, .stats-grid, .contact-grid, .detail-grid, .quote-panel { grid-template-columns: 1fr; }
+  .pillar-grid { grid-template-columns: 1fr; }
   .section-topline, .page-hero-inner { align-items: flex-start; flex-direction: column; }
   .event-card { grid-template-columns: 72px 1fr; gap: 15px; }
   .event-date { width: 68px; height: 72px; }
