@@ -273,6 +273,11 @@ body { background: var(--paper); }
 .plain-list li { display: flex; gap: 11px; align-items: flex-start; }
 .plain-list .check { margin-top: 1px; }
 .empty-state { padding: 28px; border: 1px dashed #cbd1d7; border-radius: 18px; color: var(--muted); }
+.empty-state p { margin: 8px 0 0; }
+.notice-box-spaced { margin-top: 24px; }
+.notice-link { margin-top: 14px; }
+.contact-panel h2 { font-size: 30px; }
+.top-gap { margin-top: 20px; }
 @media (max-width: 640px) {
   .hero { padding-top: 42px; }
   .hero-art { min-height: 360px; }
